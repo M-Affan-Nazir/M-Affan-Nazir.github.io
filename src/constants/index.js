@@ -18,13 +18,9 @@ import {
   threejs,
 } from "../assets";
 
-import nat from "../assets/companies/nat.jpeg"
 import eu from "../assets/companies/eu.jpg"
-import dat from "../assets/companies/dat.jpg"
-import instructor from "../assets/companies/instructor.png"
 import space_copy from "../assets/companies/space_copy.png"
 import pcl from "../assets/companies/pcl2.png"
-import resolver from "../assets/companies/resolver.jpg"
 import kroll from "../assets/companies/kroll.png"
 import facialRecognitionCnn from "../assets/projects/facialRecognitionCnn.png"
 import transformerEncoder from "../assets/projects/transformerEncoder.png"
@@ -312,43 +308,6 @@ const experiences = [
       // technologies.python
     ],
   },
-  // {
-  //   title: "Data Science Tutor",
-  //   company_name: "Self-Employed",
-  //   company_link: "https://m-affan-nazir.github.io/", // Replace with actual URL
-  //   icon: instructor, // Ensure this icon is imported or defined
-  //   iconBg: "white", // Adjust color as needed
-  //   date: "January – April 2025",
-  //   points: [
-  //     "Taught 20+ hours of live Python, helping students move from basic syntax to using data structures and writing simple algorithms.",
-  //     "Showed students how to clean and analyze data, make clear visualizations, and use beginner-friendly machine learning to solve prediction problems."
-  //   ],
-  //   technologies: [
-  //     // technologies.python,
-  //     // technologies.scikitlearn,
-  //     // technologies.pandas,
-  //     // technologies.pyplot,
-  //     // technologies.plotly,
-  //     // technologies.jupyter
-  //   ],
-  // },
-  {
-    title: "Software Engineer",
-    company_name: "NAT",
-    company_link: "https://networkforappliedtech.ca/", // Replace with actual URL
-    icon: nat, // Ensure this icon is imported or defined
-    iconBg: "#ff5caf", // Adjust color as needed
-    date: "September – December 2024",
-    points: [
-      "Contributed to building the NatHacks 2024 website and portal, improving the UI design and streamlining the code for faster loading, while helping 580+ participants access event resources and registration smoothly."
-    ],
-    technologies: [
-      // technologies.react,
-      // technologies.typescript,
-      // technologies.strapi,
-      // technologies.git,
-    ],
-  },
   {
     title: "Software Engineer",
     company_name: "Edmonton Unlimited",
@@ -367,23 +326,6 @@ const experiences = [
       // technologies.mlKit,
     ],
   },
-  // {
-  //   title: "LLM Quality Assurance Engineer",
-  //   company_name: "Data Annotation Tech",
-  //   company_link: "https://www.dataannotationtech.com/", // Replace with actual URL
-  //   icon: dat, // Ensure this icon is imported or defined
-  //   iconBg: "black", // Adjust color as needed
-  //   date: "January 2024 – April 2024",
-  //   points: [
-  //     "Evaluated 500+ generative AI code outputs — dry-running Python, JavaScript, and C++ snippets and gave feedback that boosted model accuracy.",
-  //     "Evaluated RAG models’ code completions — uploaded incomplete codebases, judged outputs against fine-grained criteria, benchmarked multiple models, and supplied corrected code for model learning."
-  //   ],
-  //   technologies: [
-  //     // technologies.python,
-  //     // technologies.javascript,
-  //     // technologies.cpp
-  //   ],
-  // },
 ];
 
 const testimonials = [
